@@ -1,6 +1,6 @@
 import React from 'react';
 import profileImg from '../assets/keshav.png'; // Ensure you have a profile image in the assets folder
-
+import resume from '../assets/resume.pdf'; // Ensure you have a resume PDF in the assets folder
 // Minimal, modern, responsive Home page matching About page style
 const Home = () => {
     return (
@@ -31,9 +31,9 @@ const Home = () => {
                         href="mailto:heyitskeshav@gmail.com?subject=Hire%20Request&body=Hey%20there,%20Kumar%20Keshav.%20I%20am%20interested%20in%20talking%20to%20you.%20Can%20we%20please%20connect?"
                         className="home-hire-btn"
                     >
-                        Hire Me
+                        Connect
                     </a>
-                    <a href="/Keshav_SDE_resume%20(1).pdf" download className="home-download-btn">Download CV</a>
+                    <a href={resume} download className="home-download-btn">Download CV</a>
                 </div>
             </div>
             <div className="home-hero-right">

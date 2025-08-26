@@ -1,0 +1,28 @@
+.about-content-flex {
+  display: flex;
+  gap: 2rem;
+}
+
+/* Desktop: side by side */
+@media (min-width: 768px) {
+  .about-content-flex {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}
+
+/* Mobile: stack */
+@media (max-width: 767px) {
+  .about-content-flex {
+    flex-direction: column;
+  }
+
+  .about-left, 
+  .about-right {
+    width: 100%;
+  }
+
+  .about-right {
+    margin-top: 1rem;
+  }
+}

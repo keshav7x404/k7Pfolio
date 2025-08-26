@@ -1,5 +1,6 @@
 import React, { useEffect } from 'react';
 import profileImg from '../assets/keshav.png';
+import './About.css';
 
 const About = () => {
     useEffect(() => {
@@ -78,9 +79,9 @@ const About = () => {
                             <a href="tel:9008748998" className="contact-value">900-874-8998</a>
                         </div>
                         <div className="contact-item">
-                            <span className="contact-icon">🎂</span>
-                            <span className="contact-label">BIRTHDAY</span>
-                            <span className="contact-value">5th April 2005</span>
+                            <span className="contact-icon">🌈</span>
+                            <span className="contact-label">INSTAGRAM</span>
+                            <a href="https://www.instagram.com/traveltales0709/" target="_blank" rel="noopener noreferrer" className="contact-value">traveltales0709</a>
                         </div>
                         <div className="contact-item">
                             <span className="contact-icon">📍</span>
